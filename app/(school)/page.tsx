@@ -40,7 +40,7 @@ export default function Home() {
       <div className="story-copy" data-reveal="text"><p className="eyebrow"><span /> Our school</p><h2>Character grows <em>alongside learning.</em></h2>
         <p>Owned by the Catholic Diocese of Issele-Uku, St. Michael’s partners with families to help each child grow in knowledge, confidence and faith. Children from different religious backgrounds are welcome.</p>
         <div className="story-quote"><HeartHandshake size={23} aria-hidden="true" /><p>“Teach me goodness, discipline and knowledge.”<small>School motto · Psalm 119:66</small></p></div>
-        <Link className="button button--ink" href="/about">Get to know St. Michael’s <ArrowUpRight size={17} aria-hidden="true" /></Link>
+        <div className="actions"><Link className="button button--ink" href="/about">Get to know St. Michael’s <ArrowUpRight size={17} aria-hidden="true" /></Link><Link className="text-link" href="/gallery">See school photos <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
       </div>
     </div></section>
     <section className="closing"><div className="container closing-inner" data-reveal="text"><div><p className="eyebrow"><span /> Admissions</p><h2>Come and <em>see us.</em></h2><p>Speak with the school office about availability, entry requirements and a visit.</p></div><Link className="button button--gold" href="/admissions">Plan a school visit <ArrowRight size={19} aria-hidden="true" /></Link></div></section>

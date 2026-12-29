@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useState } from "react";
 
-const links = [["/", "Home"], ["/about", "Our School"], ["/learning", "Learning"], ["/admissions", "Admissions"], ["/contact", "Contact"]] as const;
+const links = [["/", "Home"], ["/about", "Our School"], ["/learning", "Learning"], ["/admissions", "Admissions"], ["/gallery", "Gallery"], ["/contact", "Contact"]] as const;
 
 export function Navigation() {
   const [open, setOpen] = useState(false);

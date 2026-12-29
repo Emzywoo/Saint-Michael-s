@@ -19,7 +19,7 @@ export function Footer() {
   return <footer className="site-footer"><div className="container">
     <div className="footer-grid">
       <div><Brand dark /><p>{school.name}<br />{school.diocese}</p></div>
-      <div><h2>Explore</h2><Link href="/about">Our school</Link><Link href="/learning">Learning stages</Link><Link href="/admissions">Admissions</Link></div>
+      <div><h2>Explore</h2><Link href="/about">Our school</Link><Link href="/learning">Learning stages</Link><Link href="/admissions">Admissions</Link><Link href="/gallery">School gallery</Link></div>
       <div><h2>Contact</h2><Link href="/contact">School office</Link><a href={school.phones[0].href}>{school.phones[0].label}</a><a href={school.map} target="_blank" rel="noreferrer">Directions <ArrowUpRight size={13} aria-hidden="true" /></a></div>
       <div><h2>Parents</h2><Link href="/portal">Sign in to the school portal</Link><a href={school.officialPortal} target="_blank" rel="noreferrer">Current school portal <ArrowUpRight size={13} aria-hidden="true" /></a></div>
     </div>

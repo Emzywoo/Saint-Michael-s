@@ -4,6 +4,20 @@ export const school = {
   place: "Okpanam, Delta State, Nigeria",
   diocese: "Catholic Diocese of Issele-Uku",
   website: "https://stmichaelschoolsokpanam.com/",
+  gallery: "https://stmichaelschoolsokpanam.com/gallery/",
+  parishDirectory: "https://gcatholic.org/churches/africa/152112",
+  campusPhotos: [
+    {
+      title: "School building",
+      description: "A side view of the two-storey school building and its covered walkways.",
+      url: "https://stmichaelschoolsokpanam.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-12-at-12.19.14-1.jpeg",
+    },
+    {
+      title: "School courtyard",
+      description: "A wide view across the courtyard towards the classroom block.",
+      url: "https://stmichaelschoolsokpanam.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-12-at-12.19.14-2.jpeg",
+    },
+  ],
   officialPortal: "https://portal.stmichaelschoolsokpanam.com/signin/index",
   map: "https://www.google.com/maps/search/?api=1&query=St.+Michael+the+Archangel+Nursery+and+Primary+School+Okpanam+Delta+State",
   phones: [

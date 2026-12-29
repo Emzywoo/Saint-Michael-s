@@ -27,3 +27,5 @@ The demo sign-in is public and client-side. For an official rollout, connect a s
 - [Contact](https://stmichaelschoolsokpanam.com/contact/) supplies the location and two phone numbers. The original page’s placeholder email was omitted.
 - [Existing parent portal](https://portal.stmichaelschoolsokpanam.com/signin/index) is available for official school access.
 - Campus and classroom images are generated illustrations, labelled on the site.
+- [Official photo gallery](https://stmichaelschoolsokpanam.com/gallery/) publishes six school photographs. The redesigned gallery links to the two campus originals and the school’s full collection. The official website reserves rights to its content. Obtain written reuse permission and confirm pupil image consent before embedding or copying its photos.
+- [GCatholic parish directory](https://gcatholic.org/churches/africa/152112) corroborates the parish locality and Diocese of Issele-Uku. Its location is for the church.
