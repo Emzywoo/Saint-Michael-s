@@ -16,7 +16,7 @@ The public site includes school identity, Catholic mission, commission leadershi
 
 ## Portal walkthrough
 
-Open `/portal` and select **Fill sample credentials**. Sign in and choose one of the sample invoices under **Fees & receipts**. Run either card or bank-transfer simulation, then download the sample receipt PDF. Results persist only in the visitor’s browser. Use **Reset demo history** to rerun the walkthrough. All learner names, amounts, notices and references in the portal are demonstration data.
+Open `/portal` and select **Fill sample credentials**. Sign in and choose one of the sample invoices under **Fees & receipts**. Run either card or bank-transfer simulation, then download the sample receipt PDF. Results persist only in the visitor’s browser. Use **Reset sample history** to rerun the walkthrough. All learner names, amounts, notices and references in the portal are demonstration data.
 
 The demo sign-in is public and client-side. For an official rollout, connect a school-approved identity provider and a server-side student ledger, verify school-controlled payment webhooks, and configure receipts, access permissions and audit trails. The existing school portal is linked separately for real accounts.
 
