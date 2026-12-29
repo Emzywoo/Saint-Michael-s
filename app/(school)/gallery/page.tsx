@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Images, School } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { PhotoGallery } from "@/components/photo-gallery";
 import { PageIntro } from "@/components/page-intro";
 import { school } from "@/lib/school";
 
@@ -21,23 +22,8 @@ export default function Gallery() {
         <div className="section-heading">
           <div><p className="eyebrow"><span /> Okpanam, Delta State</p><h2 id="campus-photos">The campus <em>in photographs.</em></h2></div>
         </div>
-        <div className="info-grid gallery-grid">
-          {school.campusPhotos.map(({ title, description, url }) => (
-            <a className="info-card gallery-card" key={url} href={url} target="_blank" rel="noreferrer">
-              <span className="gallery-icon"><School size={26} aria-hidden="true" /></span>
-              <h3>{title}</h3>
-              <p>{description}</p>
-              <span className="gallery-action">Open original photo <ArrowUpRight size={17} aria-hidden="true" /></span>
-            </a>
-          ))}
-          <a className="info-card gallery-card gallery-card--collection" href={school.gallery} target="_blank" rel="noreferrer">
-            <span className="gallery-icon"><Images size={26} aria-hidden="true" /></span>
-            <h3>School photo gallery</h3>
-            <p>Browse all six pictures published by the school, including photographs of pupils.</p>
-            <span className="gallery-action">Open official gallery <ArrowUpRight size={17} aria-hidden="true" /></span>
-          </a>
-        </div>
-        <p className="source-note gallery-credit">Photographs open on the school’s website.</p>
+        <PhotoGallery />
+        <p className="source-note gallery-credit">Photos published by St. Michael’s School. <a href={school.gallery} target="_blank" rel="noreferrer">View the official gallery <ArrowUpRight size={15} aria-hidden="true" /></a></p>
       </div>
     </section>
     <section className="closing"><div className="container closing-inner">

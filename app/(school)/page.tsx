@@ -18,8 +18,8 @@ export default function Home() {
           <div className="actions"><Link href="/admissions" className="button button--gold">Explore admissions <ArrowUpRight size={19} aria-hidden="true" /></Link><a className="text-link hero-link" href="#learning">Discover our school <ArrowDown size={16} aria-hidden="true" /></a></div>
         </div>
         <figure className="hero-image">
-          <Image src="/images/campus.webp" alt="Illustration of children walking through a Nigerian school courtyard" fill sizes="(max-width: 860px) 100vw, 55vw" preload />
-          <figcaption>Illustrative school photography</figcaption>
+          <Image src="/images/school-building.webp" alt="St. Michael’s school building and covered walkways in Okpanam" fill sizes="(max-width: 860px) 100vw, 55vw" preload />
+          <figcaption>St. Michael’s campus · Okpanam</figcaption>
         </figure>
       </div>
     </section>
@@ -36,7 +36,7 @@ export default function Home() {
       </Link>;})}</div>
     </div></section>
     <section className="school-story"><div className="container story-grid">
-      <figure className="story-photo" data-reveal="photo"><Image src="/images/classroom.webp" alt="Illustration of a teacher guiding a small group of primary pupils" fill sizes="(max-width: 850px) 100vw, 50vw" /><figcaption>Illustrative classroom photography</figcaption></figure>
+      <figure className="story-photo" data-reveal="photo"><Image src="/images/school-pupils-1.webp" alt="St. Michael’s pupils gathered in the school hall" fill sizes="(max-width: 850px) 100vw, 50vw" /><figcaption>Pupils at St. Michael’s</figcaption></figure>
       <div className="story-copy" data-reveal="text"><p className="eyebrow"><span /> Our school</p><h2>Character grows <em>alongside learning.</em></h2>
         <p>Owned by the Catholic Diocese of Issele-Uku, St. Michael’s partners with families to help each child grow in knowledge, confidence and faith. Children from different religious backgrounds are welcome.</p>
         <div className="story-quote"><HeartHandshake size={23} aria-hidden="true" /><p>“Teach me goodness, discipline and knowledge.”<small>School motto · Psalm 119:66</small></p></div>

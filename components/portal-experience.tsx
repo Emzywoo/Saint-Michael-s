@@ -84,8 +84,8 @@ function Login() {
       </div>
     </section>
     <section className="login-story" aria-label="St. Michael’s School">
-      <Image src="/images/campus.webp" alt="" fill sizes="(max-width: 860px) 100vw, 50vw" />
-      <div><p className="eyebrow"><span /> St. Michael’s · Okpanam</p><p className="login-story-title">Closer to their <em>school day.</em></p><small>Illustrative photography · Independent website proposal</small></div>
+      <Image src="/images/school-building.webp" alt="" fill sizes="(max-width: 860px) 100vw, 50vw" />
+      <div><p className="eyebrow"><span /> St. Michael’s · Okpanam</p><p className="login-story-title">Closer to their <em>school day.</em></p><small>St. Michael’s campus · Independent website proposal</small></div>
     </section>
   </main>;
 }

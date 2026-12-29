@@ -6,18 +6,6 @@ export const school = {
   website: "https://stmichaelschoolsokpanam.com/",
   gallery: "https://stmichaelschoolsokpanam.com/gallery/",
   parishDirectory: "https://gcatholic.org/churches/africa/152112",
-  campusPhotos: [
-    {
-      title: "School building",
-      description: "A side view of the two-storey school building and its covered walkways.",
-      url: "https://stmichaelschoolsokpanam.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-12-at-12.19.14-1.jpeg",
-    },
-    {
-      title: "School courtyard",
-      description: "A wide view across the courtyard towards the classroom block.",
-      url: "https://stmichaelschoolsokpanam.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-12-at-12.19.14-2.jpeg",
-    },
-  ],
   officialPortal: "https://portal.stmichaelschoolsokpanam.com/signin/index",
   map: "https://www.google.com/maps/search/?api=1&query=St.+Michael+the+Archangel+Nursery+and+Primary+School+Okpanam+Delta+State",
   phones: [
@@ -25,6 +13,15 @@ export const school = {
     { label: "0803 389 6960", href: "tel:+2348033896960" },
   ],
 } as const;
+
+export const schoolPhotos = [
+  { file: "school-building", title: "School building", alt: "The St. Michael’s school building and its covered walkways in Okpanam" },
+  { file: "school-courtyard", title: "School courtyard", alt: "A view across the school courtyard toward the classroom block" },
+  { file: "school-pupils-1", title: "Pupils indoors", alt: "St. Michael’s pupils gathered in a school hall" },
+  { file: "school-pupils-2", title: "Pupils in the courtyard", alt: "Pupils standing in rows outdoors at St. Michael’s" },
+  { file: "school-pupils-3", title: "School gathering", alt: "St. Michael’s pupils gathered in rows in front of a school building" },
+  { file: "school-pupils-4", title: "Courtyard gathering", alt: "Pupils gathered in the courtyard between the school buildings" },
+] as const;
 
 export const programmes = [
   {

@@ -392,15 +392,29 @@ svg{flex-shrink:0;vertical-align:middle}
 }
 @media(max-width:370px){.programme-grid,.leadership-grid{grid-template-columns:minmax(0,1fr)}.programme-card{min-height:0}.portal-sidebar button{font-size:.74rem;gap:.4rem}}
 
-.gallery-card{grid-template-rows:auto auto 1fr auto;align-content:stretch;color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s}
-.gallery-card:is(:hover,:focus-visible){background:#f1f5ec;border-color:#779783}
-.gallery-card h3,.school-priorities h3{font:400 clamp(1.95rem,3.3vw,2.7rem)/1.06 var(--display)}
-.gallery-card p,.school-governance,.school-priorities li{color:var(--muted)}
-.gallery-icon{display:grid;place-items:center;width:3.25rem;height:3.25rem;border-radius:.5rem;background:#e7eee2}
-.gallery-action{display:inline-flex;align-items:center;gap:.45rem;margin-top:.5rem;font-size:.8rem;font-weight:850}
-.gallery-card:is(:hover,:focus-visible) .gallery-action{text-decoration:underline;text-underline-offset:.22em}
-.gallery-card--collection{background:#ecf1e7}
+.school-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.5rem)}
+.school-photo-card{min-width:0;display:block;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:.6rem;text-align:left;background:var(--paper);color:var(--ink)}
+.school-photo-frame{position:relative;display:block;overflow:hidden;aspect-ratio:4/3;background:#e1e7d7}
+.school-photo-label{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.85rem .95rem;font-size:.86rem;font-weight:850}
+.school-photo-card:is(:hover,:focus-visible) .school-photo-label{background:#eaf0e5}
+.photo-dialog{width:min(56rem,calc(100% - 1.5rem));max-width:none;max-height:calc(100dvh - 1.5rem);padding:.8rem;border:1px solid #91aa99;border-radius:.7rem;background:var(--paper);color:var(--ink)}
+.photo-dialog::backdrop{background:#0d251dec}
+.photo-dialog .dialog-close{background:var(--paper);border:1px solid var(--line)}
+.photo-dialog-frame{position:relative;width:100%;height:min(67dvh,35rem);border-radius:.37rem;background:#102f26;overflow:hidden}
+.photo-dialog-frame img{object-fit:contain}
+.photo-dialog-bar{display:grid;grid-template-columns:auto 1fr auto;gap:.5rem;text-align:center;align-items:center;padding-top:.65rem}
+.photo-dialog-bar p{line-height:1.4}
+.photo-dialog-bar small{display:block;color:var(--muted);font-size:.75rem}
 .gallery-credit{margin-top:1.15rem}
+.school-priorities h3{font:400 clamp(1.95rem,3.3vw,2.7rem)/1.06 var(--display)}
+.school-governance,.school-priorities li{color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){
+  .school-photo-frame img{transition:transform .45s var(--ease-out)}
+  .school-photo-card:is(:hover,:focus-visible) img{transform:scale(1.045)}
+  .photo-dialog[open]{animation:rise-in .3s var(--ease-out) both}
+}
+@media(max-width:860px){.school-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.school-photo-grid{grid-template-columns:minmax(0,1fr)}}
 .school-priorities ul{margin:.6rem 0 .15rem;padding-left:1.2rem}
 .school-governance{max-width:55rem;margin-bottom:1.3rem}
 .source-heading{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.5rem}

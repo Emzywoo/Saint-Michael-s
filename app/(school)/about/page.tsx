@@ -11,7 +11,7 @@ export default function About() {
   return <>
     <PageIntro label="Our School" title={<>Learning with <em>purpose.</em></>} description={school.name + " is a Catholic mission school in Okpanam, Delta State, owned by the Catholic Diocese of Issele-Uku."} />
     <section className="section"><div className="container story-grid about-story">
-      <figure className="story-photo"><Image src="/images/classroom.webp" alt="Illustration of a teacher working with primary school pupils" fill sizes="(max-width: 850px) 100vw, 49vw" /><figcaption>Illustrative classroom photography</figcaption></figure>
+      <figure className="story-photo"><Image src="/images/school-courtyard.webp" alt="The courtyard and classroom blocks of St. Michael’s School" fill sizes="(max-width: 850px) 100vw, 49vw" /><figcaption>St. Michael’s school courtyard</figcaption></figure>
       <div className="story-copy"><p className="eyebrow"><span /> Catholic mission school</p><h2>Faith, knowledge <em>and character.</em></h2>
         <p>The school provides care and education from crèche through the primary years. It welcomes children from different religious backgrounds while drawing its approach to school life from Catholic teaching.</p>
         <p>The school describes its teaching team as qualified and committed to recognising each pupil’s strengths. Teachers work with families to build confidence, academic skills, creativity and teamwork.</p>
