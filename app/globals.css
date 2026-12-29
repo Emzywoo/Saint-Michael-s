@@ -67,7 +67,7 @@ svg{flex-shrink:0;vertical-align:middle}
 .hero-copy{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:start;padding-block:clamp(2.7rem,5vw,5rem)}
 .hero-kicker{color:#ead49c}
 .hero-kicker span{background:#cba04e}
-.hero h1{font-size:clamp(4.05rem,6.8vw,7.9rem);line-height:.9;margin:.22em 0 .22em;white-space:nowrap}
+.hero h1{font-size:clamp(3.6rem,6.1vw,5.65rem);line-height:.9;margin:.22em 0 .22em;text-wrap:balance}
 .hero h1 em{color:var(--gold)}
 .hero-intro{max-width:26rem;color:#d7e3d6;font-size:clamp(.91rem,1.15vw,1.08rem)}
 .hero .actions{margin-top:1.55rem}
@@ -271,7 +271,6 @@ svg{flex-shrink:0;vertical-align:middle}
   .hero-image img{animation:picture 1.07s cubic-bezier(.22,1,.36,1) both}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:0s!important;animation-duration:0s!important}}
-@media(max-width:1050px){.hero h1{font-size:clamp(3.65rem,6.95vw,6.2rem)}}
 @media(max-width:860px){
   .hero-layout,.story-grid,.admissions-grid,.faq-layout{grid-template-columns:minmax(0,1fr)}
   .hero-layout{gap:0;min-height:auto}
